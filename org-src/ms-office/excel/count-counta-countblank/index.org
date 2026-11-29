@@ -8,6 +8,7 @@
 # #+hugo_weight: 3
 #+hugo_series: "Rumus Excel"
 #+hugo_custom_front_matter: :series_order 3
+#+hugo_custom_front_matter: :featureImage hasil-fungsi-countblank.webp
 
 * Pembuka
 

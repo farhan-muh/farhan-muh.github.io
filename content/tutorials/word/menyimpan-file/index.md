@@ -1,11 +1,12 @@
 ---
 title: "Menyimpan Dokumen di Microsoft Word"
-description: "Menyimpan dokumen di Microsoft Word, memilih folder dan nama file, menyimpan perubahan, dan membuka kembali dokumen."
 author: ["Muhamad Farhan"]
+description: "Menyimpan dokumen di Microsoft Word, memilih folder dan nama file, menyimpan perubahan, dan membuka kembali dokumen."
 date: 2026-10-19
 series: ["Word Dasar"]
 draft: false
 series_order: 2
+featureImage: "gambar-memberi-nama-dokumen.webp"
 ---
 
 ## Pembuka {#pembuka}

@@ -1,11 +1,12 @@
 ---
 title: "Menggunakan Rumus Matematika Dasar di Microsoft Excel"
-description: "Penjumlahan, pengurangan, perkalian, dan pembagian di Excel memakai rumus matematika dasar."
 author: ["Muhamad Farhan"]
+description: "Penjumlahan, pengurangan, perkalian, dan pembagian di Excel memakai rumus matematika dasar."
 date: 2026-10-27
 series: ["Rumus Excel"]
 draft: false
 series_order: 1
+featureImage: "tabel-rumus-full.webp"
 ---
 
 ## Pembuka {#pembuka}

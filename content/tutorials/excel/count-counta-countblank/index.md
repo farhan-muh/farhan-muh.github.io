@@ -1,11 +1,12 @@
 ---
 title: "Menghitung Banyak Data di Excel Menggunakan Fungsi COUNT, COUNTA, dan COUNTBLANK"
-description: "Menghitung sel berisi angka, teks, dan sel kosong di Excel dengan COUNT, COUNTA, dan COUNTBLANK."
 author: ["Muhamad Farhan"]
+description: "Menghitung sel berisi angka, teks, dan sel kosong di Excel dengan COUNT, COUNTA, dan COUNTBLANK."
 date: 2026-11-03
 series: ["Rumus Excel"]
 draft: false
 series_order: 3
+featureImage: "hasil-fungsi-countblank.webp"
 ---
 
 ## Pembuka {#pembuka}

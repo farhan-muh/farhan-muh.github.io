@@ -1,11 +1,12 @@
 ---
 title: "Memulai Mengetik di Microsoft Word"
-description: "Membuka Microsoft Word, mengenal tombol keyboard yang penting, dan latihan mengetik sederhana."
 author: ["Muhamad Farhan"]
+description: "Membuka Microsoft Word, mengenal tombol keyboard yang penting, dan latihan mengetik sederhana."
 date: 2026-10-01
 series: ["Word Dasar"]
 draft: false
 series_order: 1
+featureImage: "gambar-dokumen-kosong.webp"
 ---
 
 ## Pembuka {#pembuka}

@@ -8,6 +8,7 @@
 # #+hugo_weight: 4
 #+hugo_series: "Rumus Excel"
 #+hugo_custom_front_matter: :series_order 4
+#+hugo_custom_front_matter: :featureImage tabel-remedial-full.webp
 
 * Pembuka
 

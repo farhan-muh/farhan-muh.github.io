@@ -1,11 +1,12 @@
 ---
 title: "Menggunakan Referensi Absolut di Microsoft Excel"
-description: "Referensi absolut di Excel dan bedanya dengan referensi relatif saat rumus ditarik dengan fill handle."
 author: ["Muhamad Farhan"]
+description: "Referensi absolut di Excel dan bedanya dengan referensi relatif saat rumus ditarik dengan fill handle."
 date: 2026-11-17
 series: ["Rumus Excel"]
 draft: false
 series_order: 5
+featureImage: "tabel-full.webp"
 ---
 
 ## Pembuka {#pembuka}

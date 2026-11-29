@@ -1,11 +1,12 @@
 ---
 title: "Melakukan Perhitungan Bersyarat di Excel Menggunakan Fungsi COUNTIF, SUMIF, dan AVERAGEIF"
-description: "Perhitungan bersyarat di Excel dengan COUNTIF, SUMIF, dan AVERAGEIF."
 author: ["Muhamad Farhan"]
+description: "Perhitungan bersyarat di Excel dengan COUNTIF, SUMIF, dan AVERAGEIF."
 date: 2026-11-20
 series: ["Rumus Excel"]
 draft: false
 series_order: 6
+featureImage: "tabel-averageif-full.webp"
 ---
 
 ## Pembuka {#pembuka}

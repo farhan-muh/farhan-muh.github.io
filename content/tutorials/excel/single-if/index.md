@@ -1,11 +1,12 @@
 ---
 title: "Menggunakan Fungsi IF Tunggal untuk Uji Logika di Excel"
-description: "Fungsi IF tunggal di Excel untuk uji logika, misalnya menentukan siswa lulus atau tidak lulus."
 author: ["Muhamad Farhan"]
+description: "Fungsi IF tunggal di Excel untuk uji logika, misalnya menentukan siswa lulus atau tidak lulus."
 date: 2026-11-12
 series: ["Rumus Excel"]
 draft: false
 series_order: 4
+featureImage: "tabel-remedial-full.webp"
 ---
 
 ## Pembuka {#pembuka}
