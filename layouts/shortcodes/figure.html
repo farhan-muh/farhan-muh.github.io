@@ -1,0 +1,60 @@
+{{/* Override shortcode figure Blowfish.
+     Blowfish memakai .Get "alt" untuk <img alt>; ox-hugo tidak mengisi alt,
+     jadi alt jatuh ke teks caption tanpa prefix "Figure N:". */}}
+{{- $args := .Params -}}
+{{- $altArg := index $args "alt" -}}
+{{- $captionArg := index $args "caption" -}}
+{{- if and (not $altArg) $captionArg -}}
+  {{- $altArg = replaceRE `<span class="figure-number">Figure \d+:\s*</span>` "" $captionArg | plainify | htmlUnescape -}}
+{{- end -}}
+
+{{/* Blank line tidak boleh mengakhiri template action, jadi semua tag di atas memakai {{- -}}. */}}
+{{- $src := index $args "src" -}}
+{{- $alt := $altArg -}}
+{{- $caption := index $args "caption" -}}
+{{- $href := index $args "href" -}}
+{{- $class := index $args "class" -}}
+{{- $figureClass := index $args "figureClass" -}}
+{{- $target := index $args "target" | default "_blank" -}}
+{{- $nozoom := index $args "nozoom" | default false -}}
+{{- $disableImageOptimization := .Site.Params.disableImageOptimization | default false -}}
+{{- $url := urls.Parse $src -}}
+
+<figure{{ with $figureClass }} class="{{ . }}"{{ end }}>
+{{- with $href }}<a href="{{ . }}"{{ with $target }} target="{{ . }}"{{ end }} class="inline-block">{{ end -}}
+{{- if findRE "^https?" $url.Scheme }}
+  <img class="my-0 rounded-md{{ with $nozoom }} nozoom{{ end }}{{ with $class }} {{ . }}{{ end }}" src="{{ $url.String }}" alt="{{ $alt }}" />
+{{- else }}
+  {{- $resource := "" -}}
+  {{- with $.Page.Resources.GetMatch $url.String }}{{ $resource = . }}{{ else }}{{ with resources.GetMatch $url.String }}{{ $resource = . }}{{ end }}{{ end -}}
+  {{- with $resource }}
+    {{- if or $disableImageOptimization (eq .MediaType.SubType "svg") }}
+      <img
+        class="my-0 rounded-md{{ with $nozoom }} nozoom{{ end }}{{ with $class }} {{ . }}{{ end }}"
+        src="{{ .RelPermalink }}"
+        alt="{{ $alt }}"
+      />
+    {{- else }}
+      <img
+        class="my-0 rounded-md{{ with $nozoom }} nozoom{{ end }}{{ with $class }} {{ . }}{{ end }}"
+        loading="lazy"
+        decoding="async"
+        fetchpriority="auto"
+        alt="{{ $alt }}"
+        {{ with .Width }}width="{{ . }}"{{ end }}
+        {{ with .Height }}height="{{ . }}"{{ end }}
+        src="{{ (.Resize "800x").RelPermalink }}"
+        srcset="
+        {{- (.Resize "800x").RelPermalink }} 800w,
+        {{- (.Resize "1280x").RelPermalink }} 1280w"
+        sizes="(min-width: 768px) 50vw, 65vw"
+        data-zoom-src="{{ .RelPermalink }}"
+      />
+    {{- end }}
+  {{- else }}
+    <img class="my-0 rounded-md{{ with $nozoom }} nozoom{{ end }}{{ with $class }} {{ . }}{{ end }}" src="{{ $url.String }}" alt="{{ $alt }}" />
+  {{- end }}
+{{- end }}
+{{ if $href }}</a>{{ end }}
+{{ with $caption }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
+</figure>
