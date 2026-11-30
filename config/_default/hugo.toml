@@ -50,7 +50,7 @@ enableEmoji = true
   home = ["HTML", "RSS", "JSON", "sitemapTxt"]
 
 [related]
-  threshold = 0
+  threshold = 20
   toLower = false
 
     [[related.indices]]
