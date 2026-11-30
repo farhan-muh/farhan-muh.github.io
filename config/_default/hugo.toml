@@ -36,8 +36,18 @@ enableEmoji = true
   filename = 'sitemap-1.xml'
   priority = 0.5
 
+
+# Output tambahan: sitemap teks (/sitemap.txt)
+# Alasan: beberapa laporan komunitas menunjukkan Google Search Console
+# gagal mengambil sitemap XML di GitHub Pages, tetapi berhasil untuk teks.
+[outputFormats.sitemapTxt]
+  mediaType = 'text/plain'
+  baseName = 'sitemap'
+  isPlainText = true
+  notAlternative = true
+
 [outputs]
-  home = ["HTML", "RSS", "JSON"]
+  home = ["HTML", "RSS", "JSON", "sitemapTxt"]
 
 [related]
   threshold = 0
