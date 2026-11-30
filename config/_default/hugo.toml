@@ -33,7 +33,7 @@ enableEmoji = true
 
 [sitemap]
   changefreq = 'daily'
-  filename = 'sitemap.xml'
+  filename = 'sitemap-1.xml'
   priority = 0.5
 
 [outputs]
