@@ -1,0 +1,9 @@
+{{- /* Sitemap teks: satu URL per baris.
+       Untuk GSC yang gagal mengambil versi XML di GitHub Pages. */ -}}
+{{- range .Site.Pages -}}
+{{- if in (slice "home" "section" "page") .Kind -}}
+{{- if not .Params.noindex -}}
+{{ .Permalink }}
+{{ end -}}
+{{- end -}}
+{{- end -}}
