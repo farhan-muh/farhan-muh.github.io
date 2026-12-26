@@ -1,6 +1,8 @@
-{{/* Override shortcode figure Blowfish.
+{{/* Override shortcode figure Blowfish, disalin dari v3.14.0.
      Blowfish memakai .Get "alt" untuk <img alt>; ox-hugo tidak mengisi alt,
-     jadi alt jatuh ke teks caption tanpa prefix "Figure N:". */}}
+     jadi alt jatuh ke teks caption tanpa prefix "Figure N:".
+     Kalau upgrade tema: diff dulu dengan
+     themes/blowfish/layouts/shortcodes/figure.html sebelum menganggap ini masih cocok. */}}
 {{- $args := .Params -}}
 {{- $altArg := index $args "alt" -}}
 {{- $captionArg := index $args "caption" -}}
@@ -21,7 +23,7 @@
 {{- $url := urls.Parse $src -}}
 
 <figure{{ with $figureClass }} class="{{ . }}"{{ end }}>
-{{- with $href }}<a href="{{ . }}"{{ with $target }} target="{{ . }}"{{ end }} class="inline-block">{{ end -}}
+{{- with $href }}<a href="{{ . }}"{{ with $target }} target="{{ . }}"{{ end }}{{ if and $alt (eq $target "_blank") }} data-new-tab-note="{{ i18n "article.opens_new_tab" }}"{{ end }} class="inline-block">{{ end -}}
 {{- if findRE "^https?" $url.Scheme }}
   <img class="my-0 rounded-md{{ with $nozoom }} nozoom{{ end }}{{ with $class }} {{ . }}{{ end }}" src="{{ $url.String }}" alt="{{ $alt }}" />
 {{- else }}
