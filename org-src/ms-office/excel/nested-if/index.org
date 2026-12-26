@@ -1,5 +1,5 @@
 #+title: Menggunakan Fungsi IF Bertingkat di Excel
-#+date: 2026-12-04
+#+date: 2026-12-08
 #+description: Fungsi IF bertingkat (nested IF) di Excel untuk membagi nilai siswa ke beberapa kategori sekaligus, misalnya predikat A sampai E, lengkap dengan cara membaca rumusnya.
 #+hugo_base_dir: ../../../../
 #+hugo_section: tutorials/excel
